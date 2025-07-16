@@ -1,7 +1,10 @@
-# Theme Template Guide
-
 `rong` uses Go’s `text/template` to render themes from colors extracted from images
 or videos. This guide explains how to write and use templates effectively.
+
+> [!NOTE]
+> `rong` already has a big enough collection of built-in templates. You can check
+> these templates' output by `ls ~/.local/state/rong/`. The source templates can be
+> found [here](https://github.com/Nadim147c/rong/tree/main/templates/built-in).
 
 # Basics
 
