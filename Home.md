@@ -1,6 +1,7 @@
 # Welcome to the Rong Wiki
 
-## Rong is not stable yet!
+> [!CAUTION]
+> This is highly experimental 🧪 and expect breaking changes
 
 ## What is Rong?
 
