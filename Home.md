@@ -48,7 +48,8 @@ formatted into theme files. `rong` uses Go’s `text/template` package to accomp
 this. The template system is simple yet powerful, allowing for flexible theme
 generation. `rong` already has built-in templates for most common application.
 
-Learn more about creating templates in the [Templates](./Templates.md) section.
+Learn more about creating templates in the
+[Templates](https://github.com/Nadim147c/rong/wiki/Templates) section.
 
 ## How to Apply Generated Themes to Applications
 
