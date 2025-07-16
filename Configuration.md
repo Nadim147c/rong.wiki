@@ -4,14 +4,14 @@ This document explains how to configure `rong` using the `config.toml` file.
 This file controls how `rong` generates themes, which variant to use, and where to
 link the generated files.
 
-## Locations
+# Locations
 
 The `rong` configuration file should be`$XDG_CONFIG_HOME/rong/config.toml` (Usually
 `~/.config/rong/config.toml`). The configuration file is in `toml` format.
 
 > Note: Use `rong --config /path/to/config.toml` to load a custom config file.
 
-## Basic Structure
+# Basic Structure
 
 Here is a minimal example of a `config.toml`:
 
@@ -21,20 +21,20 @@ version = 2021
 light = false
 ```
 
-### Fields
+## Fields
 
 - `variant`: Defines the Material You color variant. Common values are `"tonal"`,
   `"expressive"`, `"vibrant"`, etc.
 - `version`: Material You specification version. For now, only `2021` is supported.
 - `light`: Whether to generate a light theme (`true`) or dark theme (`false`).
 
-## Linking Generated Files
+# Linking Generated Files
 
 The `[links]` section tells `rong` where to place each generated theme file. You can
 either assign a single path or an array of paths if you want the same file
 copied/linked to multiple locations.
 
-### Syntax
+## Syntax
 
 ```toml
 [links]
@@ -44,7 +44,7 @@ copied/linked to multiple locations.
 
 Each key must match the name of a template in your theme templates directory.
 
-### Example
+## Example
 
 ```toml
 [links]
@@ -88,13 +88,13 @@ In this example:
 - The `colors.scss` template will be symlinked to five different app config directories that support SCSS-based theming.
 - Templates like `midnight-discord.css` allow you to theme Discord clients like Vencord/Vesktop.
 
-## Notes
+# Notes
 
 - All paths support `~` for your home directory.
 - Existing files at the destination will be overwritten or replaced by symlinks.
 - Make sure you’ve named your template files exactly as the keys in `[links]`.
 
-## Tips
+# Tips
 
 - You can create your own templates and map them to any file path.
 - Use Go's `text/template` features to make templates more dynamic (see [Templates](./Templates.md)).
