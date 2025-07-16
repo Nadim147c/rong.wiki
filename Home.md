@@ -56,7 +56,7 @@ Learn more about creating templates in the
 Applying themes depends on the specific application. Many Linux applications are
 built with the GTK toolkit, and modifying global colors can apply the theme
 system-wide. Some applications—such as `swaync` or `waybar`—support custom CSS.
-`rong` generates and symlinks the theme files to their appropriate locations.
+`rong` generates and links the theme files to their appropriate locations.
 
 Learn more in the [Applying Themes](./Applying-Themes.md) section.
 

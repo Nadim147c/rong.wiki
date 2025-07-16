@@ -198,8 +198,8 @@ background = "{{ .Background }}"
    The output file will match your template filename, e.g., `mytemplate`
 
 4. **Link it**
-   Add an entry in `~/.config/rong/config.toml` to symlink the theme to your desired location.
-   More info: [Configuration](./Configuration.md#Links)
+   Add an entry in `~/.config/rong/config.toml` to link the theme to your desired
+   location. More info: [Configuration](https://github.com/Nadim147c/rong/wiki/Configuration.md#Linking-Generated-Files).
 
 ## More
 
